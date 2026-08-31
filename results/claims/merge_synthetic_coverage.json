@@ -1,0 +1,66 @@
+{
+  "claim_id": "eval.merge.synthetic_coverage",
+  "mode": "oracle",
+  "n_cases": 3,
+  "avg_coverage_a": 1,
+  "avg_coverage_b": 1,
+  "avg_coverage_both": 1,
+  "claim": "Synthetic merge fusion quality: fact coverage from branch A and B (oracle vs biased).",
+  "command": "npm run eval:merge",
+  "result_path": "results/claims/merge_synthetic_coverage.json",
+  "ok": true,
+  "generated_at": "2026-08-31T14:53:51.670Z",
+  "cases": [
+    {
+      "id": "plan_ab",
+      "coverageA": 1,
+      "coverageB": 1,
+      "coverageBoth": 1,
+      "hitA": [
+        "BLUE_WIDGET",
+        "BUDGET_CAP_50"
+      ],
+      "hitB": [
+        "GREEN_GADGET",
+        "METRIC_MTBF_10K"
+      ],
+      "missA": [],
+      "missB": [],
+      "contentPreview": "Synthesized continuation integrating both branches.\nBLUE_WIDGET BUDGET_CAP_50 GREEN_GADGET METRIC_MTBF_10K"
+    },
+    {
+      "id": "story_ab",
+      "coverageA": 1,
+      "coverageB": 1,
+      "coverageBoth": 1,
+      "hitA": [
+        "CITY_NEON",
+        "ALICE_CHEN"
+      ],
+      "hitB": [
+        "DR_VOID",
+        "ARTIFACT_PRISM"
+      ],
+      "missA": [],
+      "missB": [],
+      "contentPreview": "Synthesized continuation integrating both branches.\nCITY_NEON ALICE_CHEN DR_VOID ARTIFACT_PRISM"
+    },
+    {
+      "id": "research_ab",
+      "coverageA": 1,
+      "coverageB": 1,
+      "coverageBoth": 1,
+      "hitA": [
+        "METHOD_BOOTSTRAP",
+        "SEED_42"
+      ],
+      "hitB": [
+        "METRIC_SPEARMAN",
+        "CI_95"
+      ],
+      "missA": [],
+      "missB": [],
+      "contentPreview": "Synthesized continuation integrating both branches.\nMETHOD_BOOTSTRAP SEED_42 METRIC_SPEARMAN CI_95"
+    }
+  ]
+}

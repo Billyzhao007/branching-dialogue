@@ -1,0 +1,136 @@
+{
+  "claim_id": "eval.diagnose.synthetic_gt",
+  "n_cases": 12,
+  "exact_match_rate": 1,
+  "within1_rate": 1,
+  "avg_llm_calls": 2.5,
+  "avg_theoretical_min_calls": 3,
+  "avg_call_ratio_vs_log2": 0.8333333333333334,
+  "claim": "Synthetic GT binary-search diagnosis: exact / ±1 localization and call count vs log2(n).",
+  "command": "npm run eval:diagnose",
+  "result_path": "results/claims/diagnose_synthetic_gt.json",
+  "ok": true,
+  "generated_at": "2026-08-31T14:53:51.642Z",
+  "cases": [
+    {
+      "id": "n8_k1",
+      "expected": 1,
+      "predicted": 1,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 2,
+      "theoreticalMinCalls": 3,
+      "callRatioVsLog2": 0.6666666666666666
+    },
+    {
+      "id": "n8_k2",
+      "expected": 2,
+      "predicted": 2,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 2,
+      "theoreticalMinCalls": 3,
+      "callRatioVsLog2": 0.6666666666666666
+    },
+    {
+      "id": "n8_k4",
+      "expected": 4,
+      "predicted": 4,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 2,
+      "theoreticalMinCalls": 2,
+      "callRatioVsLog2": 1
+    },
+    {
+      "id": "n8_k6",
+      "expected": 6,
+      "predicted": 6,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 1,
+      "theoreticalMinCalls": 1,
+      "callRatioVsLog2": 1
+    },
+    {
+      "id": "n16_k1",
+      "expected": 1,
+      "predicted": 1,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 3,
+      "theoreticalMinCalls": 4,
+      "callRatioVsLog2": 0.75
+    },
+    {
+      "id": "n16_k4",
+      "expected": 4,
+      "predicted": 4,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 3,
+      "theoreticalMinCalls": 4,
+      "callRatioVsLog2": 0.75
+    },
+    {
+      "id": "n16_k8",
+      "expected": 8,
+      "predicted": 8,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 3,
+      "theoreticalMinCalls": 3,
+      "callRatioVsLog2": 1
+    },
+    {
+      "id": "n16_k14",
+      "expected": 14,
+      "predicted": 14,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 1,
+      "theoreticalMinCalls": 1,
+      "callRatioVsLog2": 1
+    },
+    {
+      "id": "n32_k1",
+      "expected": 1,
+      "predicted": 1,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 4,
+      "theoreticalMinCalls": 5,
+      "callRatioVsLog2": 0.8
+    },
+    {
+      "id": "n32_k8",
+      "expected": 8,
+      "predicted": 8,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 4,
+      "theoreticalMinCalls": 5,
+      "callRatioVsLog2": 0.8
+    },
+    {
+      "id": "n32_k16",
+      "expected": 16,
+      "predicted": 16,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 4,
+      "theoreticalMinCalls": 4,
+      "callRatioVsLog2": 1
+    },
+    {
+      "id": "n32_k30",
+      "expected": 30,
+      "predicted": 30,
+      "exact": true,
+      "within1": true,
+      "llmCalls": 1,
+      "theoreticalMinCalls": 1,
+      "callRatioVsLog2": 1
+    }
+  ]
+}

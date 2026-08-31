@@ -1,0 +1,35 @@
+# 密钥与本地环境
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+
+# 系统与 IDE
+.DS_Store
+.idea/
+.vscode/
+
+# 实验产物（按项目约定可改为跟踪 results/claims/*.json）
+# results/claims/*.json 由 smoke 生成，模板默认跟踪示例；大体积实验输出请放入 results/runs/
+results/runs/
+*.pt
+*.pth
+*.ckpt
+
+# 日志
+*.log

@@ -1,0 +1,24 @@
+{
+  "claim_id": "eval.merge.oracle_vs_biased",
+  "claim": "Oracle merge retains both-side facts; biased A-only merge drops B coverage.",
+  "command": "npm run eval:merge",
+  "result_path": "results/claims/merge_oracle_vs_biased.json",
+  "oracle": {
+    "claim_id": "eval.merge.synthetic_coverage",
+    "mode": "oracle",
+    "n_cases": 3,
+    "avg_coverage_a": 1,
+    "avg_coverage_b": 1,
+    "avg_coverage_both": 1
+  },
+  "biased": {
+    "claim_id": "eval.merge.synthetic_coverage",
+    "mode": "biased",
+    "n_cases": 3,
+    "avg_coverage_a": 1,
+    "avg_coverage_b": 0,
+    "avg_coverage_both": 0.5
+  },
+  "ok": true,
+  "generated_at": "2026-08-31T14:53:51.671Z"
+}

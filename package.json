@@ -1,0 +1,23 @@
+{
+  "name": "branching-dialogue",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Headless branching dialogue: experiment semantics + git commit/merge DAG",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval:diagnose": "tsx src/eval/run_diagnose_eval.ts",
+    "eval:merge": "tsx src/eval/run_merge_eval.ts",
+    "eval:all": "tsx src/eval/run_diagnose_eval.ts && tsx src/eval/run_merge_eval.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "live:smoke": "tsx scripts/live_llm_smoke.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

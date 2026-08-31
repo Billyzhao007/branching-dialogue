@@ -1,0 +1,13 @@
+{
+  "claim_id": "smoke.branching_dialogue.claims",
+  "claim": "Diagnose + merge synthetic claim JSON files exist and report ok=true.",
+  "command": "npm run eval:all && uv run python scripts/smoke_repro.py",
+  "result_path": "results/claims/smoke_branching_dialogue.json",
+  "ok": true,
+  "missing": [],
+  "claim_ok": {
+    "results/claims/diagnose_synthetic_gt.json": true,
+    "results/claims/merge_synthetic_coverage.json": true
+  },
+  "generated_at": "2026-08-31T14:56:05.139329+00:00"
+}
