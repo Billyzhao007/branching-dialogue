@@ -9,7 +9,7 @@
   "command": "npm run eval:merge",
   "result_path": "results/claims/merge_synthetic_coverage.json",
   "ok": true,
-  "generated_at": "2026-08-31T14:53:51.670Z",
+  "generated_at": "2026-08-31T14:56:24.990Z",
   "cases": [
     {
       "id": "plan_ab",

@@ -10,7 +10,7 @@
   "command": "npm run eval:diagnose",
   "result_path": "results/claims/diagnose_synthetic_gt.json",
   "ok": true,
-  "generated_at": "2026-08-31T14:53:51.642Z",
+  "generated_at": "2026-08-31T14:56:24.442Z",
   "cases": [
     {
       "id": "n8_k1",
